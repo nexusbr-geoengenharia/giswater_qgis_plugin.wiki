@@ -105,6 +105,12 @@ economias.
 Conjunto de instalações destinadas a transferir
 água de uma cota mais baixa para outra mais alta.
 
+##### Equipamento
+
+Equipamentos são features em um sistema de redes de água ou esgoto os quais não possuem posicionamento ou geometria associados aos mesmos. No lugar disso o seu posicionamento é definido através do relacionamento com outras features posicionadas geograficamente de forma explicita, como por exemplo os trechos de rede de água, ramais e ligações. Os equipamentos não participam diretamente da rede (ou seja, da geometria da rede). No lugar deles as features que estão associadas aos mesmos é que participam da rede.
+
+O ponto chave para determinar os vários tipos de equipamentos é que eles podem, de tempos em tempos, serem removidos de campo e colocados em almoxarifado, enquanto eles esperam para ser colocados em campo novamente.
+
 ##### ETA - Estação de Tratamento de Água
 
 Conjunto de processos, estruturas, instalações
