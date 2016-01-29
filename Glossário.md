@@ -111,6 +111,14 @@ Equipamentos são features em um sistema de redes de água ou esgoto os quais n�
 
 O ponto chave para determinar os vários tipos de equipamentos é que eles podem, de tempos em tempos, serem removidos de campo e colocados em almoxarifado, enquanto eles esperam para ser colocados em campo novamente.
 
+Exemplos de equipamentos:
+
+* Motor
+
+* Medidor de vazão
+
+* Correlacionador de ruído
+
 ##### ETA - Estação de Tratamento de Água
 
 Conjunto de processos, estruturas, instalações
